@@ -54,3 +54,5 @@ Exitem dois tipos de banco de dados: relacionais (mysql) e não relacionais (RED
 Os Bancos Relacionais usam a linguagem SQL - siquel - Structured Query Language - Linguagem Estrutural de Consulta 
 
 https://onecompiler.com/mysql
+
+teste de atualização 
